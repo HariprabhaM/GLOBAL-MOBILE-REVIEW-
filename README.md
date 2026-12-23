@@ -1,7 +1,5 @@
 Global Mobile Review Analysis & Recommendation System
 
-Project 4 | GUVI × HCL
-
 Project Type: Data Analytics, Unsupervised Machine Learning and Recommendation System
 
 Technologies: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, Streamlit
